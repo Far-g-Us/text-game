@@ -1,0 +1,10 @@
+.vscode/
+.idea/
+.venv/
+venv/
+1.txt
+2.txt
+node_modules/
+.assistant/
+*/**/__pycache__/*
+__pycache__/*
